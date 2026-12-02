@@ -96,6 +96,22 @@ void RegionalCityDataProvider::UpdateCurrentCityPopulationTotals()
 
 void RegionalCityDataProvider::UpdateRegionalCityPopulationTotals()
 {
+	// Reset the regional city population totals to zero.
+	// This fixes a bug where the regional population would increase
+	// every time a city was loaded without restarting the game.
+	regionalCityPopulationTotals.res1Pop = 0;
+	regionalCityPopulationTotals.res2Pop = 0;
+	regionalCityPopulationTotals.res3Pop = 0;
+	regionalCityPopulationTotals.cs1Pop = 0;
+	regionalCityPopulationTotals.cs2Pop = 0;
+	regionalCityPopulationTotals.cs3Pop = 0;
+	regionalCityPopulationTotals.co2Pop = 0;
+	regionalCityPopulationTotals.co3Pop = 0;
+	regionalCityPopulationTotals.irPop = 0;
+	regionalCityPopulationTotals.idPop = 0;
+	regionalCityPopulationTotals.imPop = 0;
+	regionalCityPopulationTotals.ihtPop = 0;
+
 	cISC4AppPtr pSC4App;
 
 	if (pSC4App)
