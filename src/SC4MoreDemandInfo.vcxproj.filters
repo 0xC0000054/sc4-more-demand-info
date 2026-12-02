@@ -16,9 +16,6 @@
     <Filter Include="Source Files\GZCOM">
       <UniqueIdentifier>{41f85324-01a3-4680-b8ed-3743b7f2ceb4}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\EASTL">
-      <UniqueIdentifier>{52754013-75e7-4cf3-a9e8-e68b2dd39044}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="MoreDemandInfoDllDirector.cpp">
@@ -65,8 +62,5 @@
     <ResourceCompile Include="version.rc">
       <Filter>Resource Files</Filter>
     </ResourceCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <Natvis Include="$(MSBuildThisFileDirectory)..\..\natvis\wil.natvis" />
   </ItemGroup>
 </Project>
